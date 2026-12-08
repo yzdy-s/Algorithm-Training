@@ -1,5 +1,5 @@
 # 🏆 Algorithm Training Log
-> 🎯 **Goal:** ACM Silver Medal | *Last updated: 2026-11-10 19:40:48*
+> 🎯 **Goal:** ACM Silver Medal | *Last updated: 2026-12-08 18:50:22*
 
 ## 📈 Heatmap
 ![Algorithm Training Heatmap](https://raw.githubusercontent.com/Qyf050217/Algorithm-Training/refs/heads/output/ac_heatmap.png)
@@ -10,12 +10,12 @@
     <tr>
       <td align="center"><b><font size="5" color="#2874a6">381</font> problems</b><br><font color="gray" size="2">solved for all time</font></td>
       <td align="center"><b><font size="5" color="#2874a6">381</font> problems</b><br><font color="gray" size="2">solved for the last year</font></td>
-      <td align="center"><b><font size="5" color="#2874a6">25</font> problems</b><br><font color="gray" size="2">solved for the last month</font></td>
+      <td align="center"><b><font size="5" color="#2874a6">2</font> problems</b><br><font color="gray" size="2">solved for the last month</font></td>
     </tr>
     <tr>
       <td align="center"><b><font size="5" color="#2874a6">8</font> days</b><br><font color="gray" size="2">in a row max.</font></td>
       <td align="center"><b><font size="5" color="#2874a6">8</font> days</b><br><font color="gray" size="2">in a row for the last year</font></td>
-      <td align="center"><b><font size="5" color="#2874a6">3</font> days</b><br><font color="gray" size="2">in a row for the last month</font></td>
+      <td align="center"><b><font size="5" color="#2874a6">2</font> days</b><br><font color="gray" size="2">in a row for the last month</font></td>
     </tr>
   </table>
 </div>

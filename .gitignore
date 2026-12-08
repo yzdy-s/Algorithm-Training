@@ -20,7 +20,7 @@ __pycache__/
 *.pyo
 
 # --- CPH 数据文件 (可选) ---
-.cph/
+# .cph/
 
 # --- 系统临时文件 ---
 Thumbs.db

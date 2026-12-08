@@ -1,0 +1,1 @@
+{"name": "Local: kth", "url": "d:\\文档\\OneDrive\\Desktop\\Algorithm-Training\\Attempted\\Local\\kth.cpp", "tests": [{"id": 1782657297249, "input": "2 2\n1 10\n2 3", "output": ""}], "interactive": false, "memoryLimit": 1024, "timeLimit": 3000, "srcPath": "d:\\文档\\OneDrive\\Desktop\\Algorithm-Training\\Attempted\\Local\\kth.cpp", "group": "local", "local": true}
